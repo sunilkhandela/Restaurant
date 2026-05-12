@@ -267,24 +267,23 @@ export default function ProductSection() {
 
                   </p>
 
-                  {/* Bottom */}
-                  <div className="flex items-center justify-between mt-5">
+                 <div className="flex items-center justify-between mt-5 gap-2">
 
                     {/* Price */}
-                    <span className="text-orange-500 text-[18px] font-bold">
+                        <span className="text-orange-500 text-[12px] md:text-[18px] font-bold">
 
-                      ${item.price}
+                            ${item.price}
 
-                    </span>
+                        </span>
 
-                    {/* Button */}
-                    <button className="bg-black text-white px-5 py-2 rounded-full text-sm hover:bg-orange-500 transition">
+                        {/* Button */}
+                        <button className="bg-black text-white px-3 md:px-5 py-2 rounded-full text-[12px] md:text-sm hover:bg-orange-500 transition whitespace-nowrap">
 
-                      Add To Cart
+                            Add To Cart
 
-                    </button>
+                        </button>
 
-                  </div>
+                </div>
 
                 </div>
 

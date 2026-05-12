@@ -39,24 +39,24 @@ export default function NewsletterSection() {
             {/* Right Form */}
             <div className="w-full max-w-xl">
 
-              <form className="bg-white rounded-full p-2 flex flex-col sm:flex-row items-center gap-3 shadow-2xl">
+             <form
+                    class="bg-white rounded-3xl sm:rounded-full p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shadow-2xl w-full max-w-xl mx-auto"
+                    >
+                    
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="flex-1 px-5 py-4 rounded-2xl sm:rounded-full outline-none text-black w-full"
+                    />
 
-                {/* Input */}
-                <input
-                  type="email"
-                  placeholder="Enter your email"
-                  className="w-full px-5 py-4 rounded-full outline-none text-black"
-                />
+                    <button
+                        type="submit"
+                        class="bg-orange-500 hover:bg-orange-600 transition duration-300 text-white font-semibold px-8 py-4 rounded-2xl sm:rounded-full w-full sm:w-auto"
+                    >
+                        Subscribe Now
+                    </button>
 
-                {/* Button */}
-                <button
-                  type="submit"
-                  className="w-full sm:w-auto bg-orange-500 hover:bg-orange-600 transition duration-300 text-white font-semibold px-8 py-4 rounded-full whitespace-nowrap"
-                >
-                  Subscribe Now
-                </button>
-
-              </form>
+                    </form>
 
             </div>
 
